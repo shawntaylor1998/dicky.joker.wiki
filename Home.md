@@ -1,0 +1,3 @@
+Welcome to the dicky.joker wiki!
+hi there i am looking on a well organized team who is willing to put all an every think in our team creation i have started to draw things down like for example flying cars god weapons mars riders an a lot more
+i wanna change man kind to positive because man kind all they care about is drugs and drugs is power money is fame and life is shame but telling you all know man kind will become one again 
